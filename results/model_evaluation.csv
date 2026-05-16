@@ -1,0 +1,4 @@
+Model,Vectorizer,Test Accuracy
+Naive Bayes + BoW,Bag of Words,1.0
+Logistic Regression + TF-IDF,TF-IDF,1.0
+Bidirectional LSTM,Embedding + Padding,1.0

@@ -1,0 +1,52 @@
+SAMPLE PREDICTIONS — LSTM MODEL
+==================================================
+
+[1] ✓ CORRECT
+    Message    : satisfied plan would recommend others
+    True label : positive
+    Predicted  : positive (79.2% confidence)
+
+[2] ✓ CORRECT
+    Message    : subscription working well happy service
+    True label : positive
+    Predicted  : positive (67.5% confidence)
+
+[3] ✓ CORRECT
+    Message    : want understand warranty terms product ticket number
+    True label : neutral
+    Predicted  : neutral (96.6% confidence)
+
+[4] ✓ CORRECT
+    Message    : want understand warranty terms product
+    True label : neutral
+    Predicted  : neutral (93.6% confidence)
+
+[5] ✓ CORRECT
+    Message    : unhappy account worked since last week
+    True label : negative
+    Predicted  : negative (90.3% confidence)
+
+[6] ✓ CORRECT
+    Message    : refund process fast convenient
+    True label : positive
+    Predicted  : positive (71.2% confidence)
+
+[7] ✓ CORRECT
+    Message    : product quality bad regret purchasing
+    True label : negative
+    Predicted  : negative (86.5% confidence)
+
+[8] ✓ CORRECT
+    Message    : refund still pending experience frustrating
+    True label : negative
+    Predicted  : negative (79.8% confidence)
+
+[9] ✓ CORRECT
+    Message    : someone explain difference plans
+    True label : neutral
+    Predicted  : neutral (98.7% confidence)
+
+[10] ✓ CORRECT
+    Message    : share status subscription request please respond soon possible
+    True label : neutral
+    Predicted  : neutral (99.0% confidence)
